@@ -1,0 +1,14 @@
+{
+  "name": "clawdius-connector",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local connector agent for Clawdius subscriber OpenClaw hosts",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {}
+}

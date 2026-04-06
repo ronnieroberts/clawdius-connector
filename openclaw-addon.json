@@ -1,0 +1,55 @@
+{
+  "name": "clawdius-connector",
+  "version": "1.0.0",
+  "description": "Connector agent that polls the Clawdius cloud for Alexa voice commands and executes them against a local OpenClaw instance",
+  "main": "src/index.js",
+  "permissions": [
+    "network",
+    "filesystem",
+    "process"
+  ],
+  "config": [
+    {
+      "key": "CLAWDIUS_TENANT_ID",
+      "label": "Tenant ID",
+      "description": "Your Clawdius tenant ID from the dashboard at clawdius.com",
+      "required": true,
+      "secret": false
+    },
+    {
+      "key": "CLAWDIUS_CONNECTOR_ID",
+      "label": "Connector ID",
+      "description": "Unique identifier for this connector instance (auto-assigned on first enroll)",
+      "required": false,
+      "secret": false
+    },
+    {
+      "key": "CLAWDIUS_BRIDGE_URL",
+      "label": "Bridge URL",
+      "description": "Claw-dius cloud bridge endpoint (default: https://api.claw-dius.com)",
+      "required": true,
+      "secret": false
+    },
+    {
+      "key": "CLAWDIUS_ENROLLMENT_CODE",
+      "label": "Enrollment Code",
+      "description": "One-time enrollment code from your Clawdius dashboard (only needed for first-time setup)",
+      "required": false,
+      "secret": true
+    },
+    {
+      "key": "OPENCLAW_LOCAL_URL",
+      "label": "OpenClaw Local URL",
+      "description": "URL of your local OpenClaw instance (default: http://127.0.0.1:18789)",
+      "required": false,
+      "secret": false
+    },
+    {
+      "key": "CLAWDIUS_HEARTBEAT_MS",
+      "label": "Heartbeat Interval (ms)",
+      "description": "How often the connector polls for new commands (default: 30000)",
+      "required": false,
+      "secret": false
+    }
+  ]
+}
